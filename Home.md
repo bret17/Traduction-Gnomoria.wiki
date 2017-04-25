@@ -1,0 +1,1 @@
+Si quelqu'un connait la façon de tester les mises à jour locales des fichiers du mod, il serait intéressant de l'indiquer sur cette page. Suffit-il de copier-coller quelque part les fichiers ? (on peut rêver :) )
